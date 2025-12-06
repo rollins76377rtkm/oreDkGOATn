@@ -1,0 +1,16 @@
+import random
+
+print("Chào mừng đến với trò chơi đoán số!")
+number = random.randint(1, 100)
+
+guess = int(input("Hãy đoán số từ 1 đến 100: "))
+
+while guess != number:
+    if guess < number:
+        print("Số bạn đoán nhỏ hơn đáp án!")
+    else:
+        print("Số bạn đoán lớn hơn đáp án!")
+
+    guess = int(input("Hãy đoán lại: "))
+
+print("Chúc mừng! Bạn đã đoán đúng số", number)
